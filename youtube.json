@@ -1,5 +1,5 @@
 {
- "lastUpdateDate": "17/12/2026",
+ "lastUpdateDate": "23/12/2026",
  "channelLink": "https://youtube.com/@haravyakirbuta?si=KVjk9IJwNwqfe0V9",
  "subscriptionLink": "https://www.youtube.com/@haravyakirbuta?sub_confirmation=1",
  "channel": {
@@ -11,16 +11,40 @@
  },
  "statistics": {
   "subscriberCount": 1620,
-  "viewCount": 405965,
-  "videoCount": 3064
+  "viewCount": 408170,
+  "videoCount": 3072
  },
  "playlists": {
+  "PLFBxwFXVOcGM": {
+   "playlistId": "PLFBxwFXVOcGM",
+   "title": "הלכות בית הכנסת",
+   "description": "שיעורים בנושא הלכות בית הכנסת מפי הרב אסף סימן טוב",
+   "thumbnail": "https://i.ytimg.com/vi/Q2u41lZ6tFQ/maxresdefault.jpg",
+   "itemCount": 1,
+   "url": "https://www.youtube.com/playlist?list=PLFBxwFXVOcGM",
+   "publishedAt": "2026-12-17T18:56:50.76038Z",
+   "class": "",
+   "category": "",
+   "type": "",
+   "class_key": "",
+   "category_key": "",
+   "type_key": "",
+   "author": "",
+   "author_key": "",
+   "videos": [
+    {
+     "id": "Q2u41lZ6tFQ",
+     "title": "הלכות בית הכנסת שיעור ראשון הרב אסף סימן טוב",
+     "publishedAt": "2026-12-17T18:58:22Z"
+    }
+   ]
+  },
   "PLUt7G-H1Wnyo": {
    "playlistId": "PLUt7G-H1Wnyo",
    "title": "תמורה",
    "description": "דף יומי מסכת תמורה",
-   "thumbnail": "https://i.ytimg.com/vi/IFfDnev0LFM/maxresdefault.jpg",
-   "itemCount": 2,
+   "thumbnail": "https://i.ytimg.com/vi/IB140WbctgU/maxresdefault.jpg",
+   "itemCount": 7,
    "url": "https://www.youtube.com/playlist?list=PLUt7G-H1Wnyo",
    "publishedAt": "2026-12-16T21:25:22.73510485Z",
    "class": "",
@@ -32,6 +56,31 @@
    "author": "",
    "author_key": "",
    "videos": [
+    {
+     "id": "IB140WbctgU",
+     "title": "הדף היומי מסכת תמורה דף ח' הרב יקיר בוטה",
+     "publishedAt": "2026-12-21T20:36:03Z"
+    },
+    {
+     "id": "a7Cp7OuKIIc",
+     "title": "הדף היומי מסכת תמורה דף ז' הרב יקיר בוטה",
+     "publishedAt": "2026-12-21T20:19:06Z"
+    },
+    {
+     "id": "aRgSZu_9xMc",
+     "title": "הדף היומי מסכת תמורה דף ו' הרב יקיר בוטה",
+     "publishedAt": "2026-12-19T21:00:24Z"
+    },
+    {
+     "id": "-7RFRJZ8zPk",
+     "title": "הדף היומי מסכת תמורה דף ה' הרב יקיר בוטה",
+     "publishedAt": "2026-12-19T20:20:38Z"
+    },
+    {
+     "id": "AjPQXXbpMIQ",
+     "title": "הדף היומי מסכת תמורה דף ד' הרב יקיר בוטה",
+     "publishedAt": "2026-12-17T19:17:04Z"
+    },
     {
      "id": "IFfDnev0LFM",
      "title": "הדף היומי מסכת תמורה דף ג' הרב יקיר בוטה",
@@ -51,7 +100,7 @@
    "thumbnail": "https://i.ytimg.com/vi/2SnUZ42mPjs/maxresdefault.jpg",
    "itemCount": 32,
    "url": "https://www.youtube.com/playlist?list=PLEGNctm2tRYA",
-   "publishedAt": "2026-11-14T20:00:33.782764677Z",
+   "publishedAt": "2026-11-14T20:00:33.782764Z",
    "class": "",
    "category": "",
    "type": "",
@@ -6370,8 +6419,8 @@
    "playlistId": "PL2JKmGjvvRUbSSr_xgvwsNHCpd3e4deWz",
    "title": "חסידות ופנימיות",
    "description": "",
-   "thumbnail": "https://i.ytimg.com/vi/n5aLuBGgbXM/maxresdefault.jpg",
-   "itemCount": 148,
+   "thumbnail": "https://i.ytimg.com/vi/lfU-u0dAicU/maxresdefault.jpg",
+   "itemCount": 149,
    "url": "https://www.youtube.com/playlist?list=PL2JKmGjvvRUbSSr_xgvwsNHCpd3e4deWz",
    "publishedAt": "2023-12-20T20:17:29.59028Z",
    "class": "קבלה",
@@ -6383,6 +6432,11 @@
    "author_key": "yakirButa",
    "type_key": "",
    "videos": [
+    {
+     "id": "lfU-u0dAicU",
+     "title": "סיפור על הבעש\"ט מס' 132 -  הרב יקיר בוטה",
+     "publishedAt": "2026-12-18T13:41:25Z"
+    },
     {
      "id": "n5aLuBGgbXM",
      "title": "סיפור על הבעש\"ט מס' 131 -  הרב יקיר בוטה",
@@ -8660,7 +8714,7 @@
    "title": "מסכת אבות",
    "description": "",
    "thumbnail": "https://i.ytimg.com/vi/KHq6npxYq3o/sddefault.jpg",
-   "itemCount": 122,
+   "itemCount": 123,
    "url": "https://www.youtube.com/playlist?list=PL2JKmGjvvRUYxHddVQLFBnzgLyEjfmY00",
    "publishedAt": "2023-05-03T07:06:10.26959Z",
    "class": "מוסר",
@@ -8672,6 +8726,11 @@
    "author_key": "yogevButa",
    "type_key": "",
    "videos": [
+    {
+     "id": "q1fMwZ314AM",
+     "title": "פרקי אבות פרק ו' משנה ה' הרב יוגב בוטה",
+     "publishedAt": "2026-12-21T20:47:25Z"
+    },
     {
      "id": "fXZl86HARmA",
      "title": "פרקי אבות פרק ו' משנה ד' הרב יוגב בוטה",
@@ -16212,7 +16271,7 @@
    "title": "סיפורים קצרים",
    "description": "",
    "thumbnail": "https://i.ytimg.com/vi/FXTnnCWF6WM/maxresdefault.jpg",
-   "itemCount": 183,
+   "itemCount": 184,
    "url": "https://www.youtube.com/playlist?list=PL2JKmGjvvRUYnj2R46iBMEXH8OsFWtJev",
    "publishedAt": "2020-04-28T16:24:41.192098Z",
    "class": "",
@@ -16224,6 +16283,11 @@
    "author_key": "yakirButa",
    "type_key": "",
    "videos": [
+    {
+     "id": "lfU-u0dAicU",
+     "title": "סיפור על הבעש\"ט מס' 132 -  הרב יקיר בוטה",
+     "publishedAt": "2026-12-18T13:41:25Z"
+    },
     {
      "id": "n5aLuBGgbXM",
      "title": "סיפור על הבעש\"ט מס' 131 -  הרב יקיר בוטה",
@@ -17191,7 +17255,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-17T11:53:49Z",
+ "updatedAt": "2026-12-23T17:05:40Z",
  "ordering": {
   "authors": [],
   "classes": [],
