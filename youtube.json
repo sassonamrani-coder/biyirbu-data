@@ -17257,7 +17257,11 @@
  },
  "updatedAt": "2026-12-23T17:46:17Z",
  "ordering": {
-  "authors": [],
+  "authors": [
+   "yakirButa",
+   "asafSimantov",
+   "yogevButa"
+  ],
   "classes": [],
   "categories": {},
   "types": {},
