@@ -22,12 +22,17 @@ jobs:
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
-        run: python scripts/sync_youtube.py youtube.json
-      - name: Commit
+        # An admin device may publish while this runs: then start again from the newest version.
         run: |
           git config user.name "youtube-sync"
           git config user.email "actions@users.noreply.github.com"
-          git add youtube.json
-          git diff --cached --quiet || git commit -m "YouTube sync"
-          git pull --rebase
-          git push
+          for i in 1 2 3; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git reset -q --hard "origin/$GITHUB_REF_NAME"
+            python scripts/sync_youtube.py youtube.json
+            git add youtube.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "YouTube sync"
+            git push && exit 0
+          done
+          exit 1
