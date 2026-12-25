@@ -1,5 +1,5 @@
 {
- "lastUpdateDate": "24/12/2026",
+ "lastUpdateDate": "25/12/2026",
  "channelLink": "https://youtube.com/@haravyakirbuta?si=KVjk9IJwNwqfe0V9",
  "subscriptionLink": "https://www.youtube.com/@haravyakirbuta?sub_confirmation=1",
  "channel": {
@@ -11,10 +11,59 @@
  },
  "statistics": {
   "subscriberCount": 1620,
-  "viewCount": 408380,
-  "videoCount": 3072
+  "viewCount": 408708,
+  "videoCount": 3074
  },
  "playlists": {
+  "PLY9D3XtMEZPw": {
+   "playlistId": "PLY9D3XtMEZPw",
+   "title": "סיפורי הבעש\"ט",
+   "description": "סיפורי הבעל שם טוב",
+   "thumbnail": "https://i.ytimg.com/vi/FXvgkhYTIKQ/sddefault.jpg",
+   "itemCount": 6,
+   "url": "https://www.youtube.com/playlist?list=PLY9D3XtMEZPw",
+   "publishedAt": "2026-12-24T18:35:47.608324899Z",
+   "class": "",
+   "category": "",
+   "type": "",
+   "class_key": "",
+   "category_key": "",
+   "type_key": "",
+   "author": "",
+   "author_key": "",
+   "videos": [
+    {
+     "id": "FXvgkhYTIKQ",
+     "title": "סיפור על הבעש\"ט מס' 133 -  הרב יקיר בוטה",
+     "publishedAt": "2026-12-24T18:44:47Z"
+    },
+    {
+     "id": "lfU-u0dAicU",
+     "title": "סיפור על הבעש\"ט מס' 132 -  הרב יקיר בוטה",
+     "publishedAt": "2026-12-18T13:41:25Z"
+    },
+    {
+     "id": "n5aLuBGgbXM",
+     "title": "סיפור על הבעש\"ט מס' 131 -  הרב יקיר בוטה",
+     "publishedAt": "2026-12-08T19:35:02Z"
+    },
+    {
+     "id": "Gr8Qjn4p0DE",
+     "title": "סיפור על הבעש\"ט מס' 130 -  הרב יקיר בוטה",
+     "publishedAt": "2026-12-02T18:47:38Z"
+    },
+    {
+     "id": "3sKBmwhwFEM",
+     "title": "סיפור על הבעש\"ט מס' 129 -  הרב יקיר בוטה",
+     "publishedAt": "2026-11-24T20:06:57Z"
+    },
+    {
+     "id": "VvKlRU34LS0",
+     "title": "סיפור על הבעש\"ט מס' 128 -  הרב יקיר בוטה",
+     "publishedAt": "2026-11-17T19:35:43Z"
+    }
+   ]
+  },
   "PLFBxwFXVOcGM": {
    "playlistId": "PLFBxwFXVOcGM",
    "title": "הלכות בית הכנסת",
@@ -43,8 +92,8 @@
    "playlistId": "PLUt7G-H1Wnyo",
    "title": "תמורה",
    "description": "דף יומי מסכת תמורה",
-   "thumbnail": "https://i.ytimg.com/vi/IB140WbctgU/maxresdefault.jpg",
-   "itemCount": 7,
+   "thumbnail": "https://i.ytimg.com/vi/QdJCma8hLcU/maxresdefault.jpg",
+   "itemCount": 8,
    "url": "https://www.youtube.com/playlist?list=PLUt7G-H1Wnyo",
    "publishedAt": "2026-12-16T21:25:22.73510485Z",
    "class": "גמרא",
@@ -56,6 +105,11 @@
    "author": "הרב יקיר בוטה",
    "author_key": "yakirButa",
    "videos": [
+    {
+     "id": "QdJCma8hLcU",
+     "title": "הדף היומי מסכת תמורה דף ט' הרב יקיר בוטה",
+     "publishedAt": "2026-12-25T06:06:34Z"
+    },
     {
      "id": "IB140WbctgU",
      "title": "הדף היומי מסכת תמורה דף ח' הרב יקיר בוטה",
@@ -6419,8 +6473,8 @@
    "playlistId": "PL2JKmGjvvRUbSSr_xgvwsNHCpd3e4deWz",
    "title": "חסידות ופנימיות",
    "description": "",
-   "thumbnail": "https://i.ytimg.com/vi/lfU-u0dAicU/maxresdefault.jpg",
-   "itemCount": 149,
+   "thumbnail": "https://i.ytimg.com/vi/14v3aAgV_aE/maxresdefault.jpg",
+   "itemCount": 144,
    "url": "https://www.youtube.com/playlist?list=PL2JKmGjvvRUbSSr_xgvwsNHCpd3e4deWz",
    "publishedAt": "2023-12-20T20:17:29.59028Z",
    "class": "קבלה",
@@ -6432,31 +6486,6 @@
    "author_key": "yakirButa",
    "type_key": "",
    "videos": [
-    {
-     "id": "lfU-u0dAicU",
-     "title": "סיפור על הבעש\"ט מס' 132 -  הרב יקיר בוטה",
-     "publishedAt": "2026-12-18T13:41:25Z"
-    },
-    {
-     "id": "n5aLuBGgbXM",
-     "title": "סיפור על הבעש\"ט מס' 131 -  הרב יקיר בוטה",
-     "publishedAt": "2026-12-08T19:35:02Z"
-    },
-    {
-     "id": "Gr8Qjn4p0DE",
-     "title": "סיפור על הבעש\"ט מס' 130 -  הרב יקיר בוטה",
-     "publishedAt": "2026-12-02T18:47:38Z"
-    },
-    {
-     "id": "3sKBmwhwFEM",
-     "title": "סיפור על הבעש\"ט מס' 129 -  הרב יקיר בוטה",
-     "publishedAt": "2026-11-24T20:06:57Z"
-    },
-    {
-     "id": "VvKlRU34LS0",
-     "title": "סיפור על הבעש\"ט מס' 128 -  הרב יקיר בוטה",
-     "publishedAt": "2026-11-17T19:35:43Z"
-    },
     {
      "id": "14v3aAgV_aE",
      "title": "סיפור על הבעש\"ט מס' 127 -  הרב יקיר בוטה",
@@ -16271,7 +16300,7 @@
    "title": "סיפורים קצרים",
    "description": "",
    "thumbnail": "https://i.ytimg.com/vi/FXTnnCWF6WM/maxresdefault.jpg",
-   "itemCount": 184,
+   "itemCount": 179,
    "url": "https://www.youtube.com/playlist?list=PL2JKmGjvvRUYnj2R46iBMEXH8OsFWtJev",
    "publishedAt": "2020-04-28T16:24:41.192098Z",
    "class": "",
@@ -16283,31 +16312,6 @@
    "author_key": "yakirButa",
    "type_key": "",
    "videos": [
-    {
-     "id": "lfU-u0dAicU",
-     "title": "סיפור על הבעש\"ט מס' 132 -  הרב יקיר בוטה",
-     "publishedAt": "2026-12-18T13:41:25Z"
-    },
-    {
-     "id": "n5aLuBGgbXM",
-     "title": "סיפור על הבעש\"ט מס' 131 -  הרב יקיר בוטה",
-     "publishedAt": "2026-12-08T19:35:02Z"
-    },
-    {
-     "id": "Gr8Qjn4p0DE",
-     "title": "סיפור על הבעש\"ט מס' 130 -  הרב יקיר בוטה",
-     "publishedAt": "2026-12-02T18:47:38Z"
-    },
-    {
-     "id": "3sKBmwhwFEM",
-     "title": "סיפור על הבעש\"ט מס' 129 -  הרב יקיר בוטה",
-     "publishedAt": "2026-11-24T20:06:57Z"
-    },
-    {
-     "id": "VvKlRU34LS0",
-     "title": "סיפור על הבעש\"ט מס' 128 -  הרב יקיר בוטה",
-     "publishedAt": "2026-11-17T19:35:43Z"
-    },
     {
      "id": "14v3aAgV_aE",
      "title": "סיפור על הבעש\"ט מס' 127 -  הרב יקיר בוטה",
@@ -17255,7 +17259,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-24T14:46:00Z",
+ "updatedAt": "2026-12-25T06:20:11Z",
  "ordering": {
   "authors": [
    "yakirButa",
