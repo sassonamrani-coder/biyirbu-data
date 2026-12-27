@@ -1,5 +1,5 @@
 {
- "lastUpdateDate": "26/12/2026",
+ "lastUpdateDate": "27/12/2026",
  "channelLink": "https://youtube.com/@haravyakirbuta?si=KVjk9IJwNwqfe0V9",
  "subscriptionLink": "https://www.youtube.com/@haravyakirbuta?sub_confirmation=1",
  "channel": {
@@ -11,8 +11,8 @@
  },
  "statistics": {
   "subscriberCount": 1620,
-  "viewCount": 408938,
-  "videoCount": 3079
+  "viewCount": 409199,
+  "videoCount": 3080
  },
  "playlists": {
   "PLS833JaiVX9M": {
@@ -8906,7 +8906,7 @@
    "title": "מסכת אבות",
    "description": "",
    "thumbnail": "https://i.ytimg.com/vi/KHq6npxYq3o/sddefault.jpg",
-   "itemCount": 123,
+   "itemCount": 124,
    "url": "https://www.youtube.com/playlist?list=PL2JKmGjvvRUYxHddVQLFBnzgLyEjfmY00",
    "publishedAt": "2023-05-03T07:06:10.26959Z",
    "class": "מוסר",
@@ -8918,6 +8918,11 @@
    "author_key": "yogevButa",
    "type_key": "",
    "videos": [
+    {
+     "id": "VDPX7SBIu00",
+     "title": "פרקי אבות פרק ו' משנה ו' מעלת התורה הרב יוגב בוטה",
+     "publishedAt": "2026-12-27T17:10:57Z"
+    },
     {
      "id": "q1fMwZ314AM",
      "title": "פרקי אבות פרק ו' משנה ה' הרב יוגב בוטה",
@@ -16676,7 +16681,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-26T21:40:25Z",
+ "updatedAt": "2026-12-27T18:12:31Z",
  "ordering": {
   "authors": [
    "yakirButa",
