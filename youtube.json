@@ -1,5 +1,5 @@
 {
- "lastUpdateDate": "27/12/2026",
+ "lastUpdateDate": "30/12/2026",
  "channelLink": "https://youtube.com/@haravyakirbuta?si=KVjk9IJwNwqfe0V9",
  "subscriptionLink": "https://www.youtube.com/@haravyakirbuta?sub_confirmation=1",
  "channel": {
@@ -10,9 +10,9 @@
   "thumbnail": "https://yt3.ggpht.com/8mNNu1_6bSi_4lsqUx6EqW-Vg6py8KqYsr5oW7g_OQsiiGO35ypzBpxRSv-9YBcHI7xdQL9n=s800-c-k-c0x00ffffff-no-rj"
  },
  "statistics": {
-  "subscriberCount": 1620,
-  "viewCount": 409199,
-  "videoCount": 3080
+  "subscriberCount": 1630,
+  "viewCount": 410480,
+  "videoCount": 3083
  },
  "playlists": {
   "PLS833JaiVX9M": {
@@ -22,7 +22,7 @@
    "thumbnail": "https://i.ytimg.com/vi/RC0gsNCUmwU/sddefault.jpg",
    "itemCount": 15,
    "url": "https://www.youtube.com/playlist?list=PLS833JaiVX9M",
-   "publishedAt": "2026-12-26T21:28:11.949210342Z",
+   "publishedAt": "2026-12-26T21:28:11.94921Z",
    "class": "הלכות",
    "category": "חגים",
    "type": "",
@@ -106,7 +106,7 @@
    "thumbnail": "https://i.ytimg.com/vi/ClGUkuLRmEA/maxresdefault.jpg",
    "itemCount": 7,
    "url": "https://www.youtube.com/playlist?list=PLOyfipoxlAsA",
-   "publishedAt": "2026-12-26T21:23:09.123747098Z",
+   "publishedAt": "2026-12-26T21:23:09.123747Z",
    "class": "הלכות",
    "category": "חגים",
    "type": "",
@@ -160,7 +160,7 @@
    "thumbnail": "https://i.ytimg.com/vi/FXvgkhYTIKQ/maxresdefault.jpg",
    "itemCount": 132,
    "url": "https://www.youtube.com/playlist?list=PLY9D3XtMEZPw",
-   "publishedAt": "2026-12-24T18:35:47.608324899Z",
+   "publishedAt": "2026-12-24T18:35:47.608324Z",
    "class": "מוסר",
    "category": "",
    "type": "",
@@ -836,10 +836,10 @@
    "playlistId": "PLFBxwFXVOcGM",
    "title": "הלכות בית הכנסת",
    "description": "שיעורים בנושא הלכות בית הכנסת מפי הרב אסף סימן טוב",
-   "thumbnail": "https://i.ytimg.com/vi/jyHvs75G13g/hqdefault.jpg",
+   "thumbnail": "https://i.ytimg.com/vi/jyHvs75G13g/maxresdefault.jpg",
    "itemCount": 2,
    "url": "https://www.youtube.com/playlist?list=PLFBxwFXVOcGM",
-   "publishedAt": "2026-12-17T18:56:50.760380589Z",
+   "publishedAt": "2026-12-17T18:56:50.76038Z",
    "class": "הלכות",
    "category": "",
    "type": "",
@@ -865,8 +865,8 @@
    "playlistId": "PLUt7G-H1Wnyo",
    "title": "תמורה",
    "description": "דף יומי מסכת תמורה",
-   "thumbnail": "https://i.ytimg.com/vi/oo-8Ep4qI4o/maxresdefault.jpg",
-   "itemCount": 12,
+   "thumbnail": "https://i.ytimg.com/vi/MODBvQ9g4Sk/maxresdefault.jpg",
+   "itemCount": 15,
    "url": "https://www.youtube.com/playlist?list=PLUt7G-H1Wnyo",
    "publishedAt": "2026-12-16T21:25:22.73510485Z",
    "class": "גמרא",
@@ -878,6 +878,21 @@
    "author": "הרב יקיר בוטה",
    "author_key": "yakirButa",
    "videos": [
+    {
+     "id": "MODBvQ9g4Sk",
+     "title": "הדף היומי מסכת תמורה דף טז' הרב יקיר בוטה",
+     "publishedAt": "2026-12-30T03:19:47Z"
+    },
+    {
+     "id": "HyJYX-x2kHQ",
+     "title": "הדף היומי מסכת תמורה דף טו' הרב יקיר בוטה",
+     "publishedAt": "2026-12-29T21:58:40Z"
+    },
+    {
+     "id": "TY7-ekc29g0",
+     "title": "הדף היומי מסכת תמורה דף יד' הרב יקיר בוטה",
+     "publishedAt": "2026-12-29T21:54:30Z"
+    },
     {
      "id": "oo-8Ep4qI4o",
      "title": "הדף היומי מסכת תמורה דף יג' הרב יקיר בוטה",
@@ -16681,7 +16696,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T21:56:49Z",
+ "updatedAt": "2026-12-30T07:11:47Z",
  "ordering": {
   "authors": [
    "yakirButa",
