@@ -1,5 +1,5 @@
 {
- "lastUpdateDate": "30/12/2026",
+ "lastUpdateDate": "31/12/2026",
  "channelLink": "https://youtube.com/@haravyakirbuta?si=KVjk9IJwNwqfe0V9",
  "subscriptionLink": "https://www.youtube.com/@haravyakirbuta?sub_confirmation=1",
  "channel": {
@@ -11,8 +11,8 @@
  },
  "statistics": {
   "subscriberCount": 1630,
-  "viewCount": 410480,
-  "videoCount": 3083
+  "viewCount": 410925,
+  "videoCount": 3084
  },
  "playlists": {
   "PLS833JaiVX9M": {
@@ -865,8 +865,8 @@
    "playlistId": "PLUt7G-H1Wnyo",
    "title": "תמורה",
    "description": "דף יומי מסכת תמורה",
-   "thumbnail": "https://i.ytimg.com/vi/MODBvQ9g4Sk/maxresdefault.jpg",
-   "itemCount": 15,
+   "thumbnail": "https://i.ytimg.com/vi/_ZnC7LkJxCU/maxresdefault.jpg",
+   "itemCount": 16,
    "url": "https://www.youtube.com/playlist?list=PLUt7G-H1Wnyo",
    "publishedAt": "2026-12-16T21:25:22.73510485Z",
    "class": "גמרא",
@@ -878,6 +878,11 @@
    "author": "הרב יקיר בוטה",
    "author_key": "yakirButa",
    "videos": [
+    {
+     "id": "_ZnC7LkJxCU",
+     "title": "הדף היומי מסכת תמורה דף יז' הרב יקיר בוטה",
+     "publishedAt": "2026-12-30T23:10:40Z"
+    },
     {
      "id": "MODBvQ9g4Sk",
      "title": "הדף היומי מסכת תמורה דף טז' הרב יקיר בוטה",
@@ -16696,7 +16701,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-30T07:11:47Z",
+ "updatedAt": "2026-12-31T07:00:37Z",
  "ordering": {
   "authors": [
    "yakirButa",
