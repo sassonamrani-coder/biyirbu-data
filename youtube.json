@@ -1,5 +1,5 @@
 {
- "lastUpdateDate": "31/12/2026",
+ "lastUpdateDate": "02/01/2027",
  "channelLink": "https://youtube.com/@haravyakirbuta?si=KVjk9IJwNwqfe0V9",
  "subscriptionLink": "https://www.youtube.com/@haravyakirbuta?sub_confirmation=1",
  "channel": {
@@ -11,8 +11,8 @@
  },
  "statistics": {
   "subscriberCount": 1630,
-  "viewCount": 410925,
-  "videoCount": 3084
+  "viewCount": 411484,
+  "videoCount": 3085
  },
  "playlists": {
   "PLS833JaiVX9M": {
@@ -157,10 +157,10 @@
    "playlistId": "PLY9D3XtMEZPw",
    "title": "סיפורי הבעש\"ט",
    "description": "סיפורי הבעל שם טוב",
-   "thumbnail": "https://i.ytimg.com/vi/FXvgkhYTIKQ/maxresdefault.jpg",
-   "itemCount": 132,
+   "thumbnail": "https://i.ytimg.com/vi/lcPpazH-oBM/hqdefault.jpg",
+   "itemCount": 133,
    "url": "https://www.youtube.com/playlist?list=PLY9D3XtMEZPw",
-   "publishedAt": "2026-12-24T18:35:47.608324Z",
+   "publishedAt": "2026-12-24T18:35:47.608324899Z",
    "class": "מוסר",
    "category": "",
    "type": "",
@@ -170,6 +170,11 @@
    "author": "הרב יקיר בוטה",
    "author_key": "yakirButa",
    "videos": [
+    {
+     "id": "lcPpazH-oBM",
+     "title": "סיפור על הבעש\"ט מס' 134 -  הרב יקיר בוטה",
+     "publishedAt": "2027-01-01T13:27:20Z"
+    },
     {
      "id": "FXvgkhYTIKQ",
      "title": "סיפור על הבעש\"ט מס' 133 -  הרב יקיר בוטה",
@@ -868,7 +873,7 @@
    "thumbnail": "https://i.ytimg.com/vi/_ZnC7LkJxCU/maxresdefault.jpg",
    "itemCount": 16,
    "url": "https://www.youtube.com/playlist?list=PLUt7G-H1Wnyo",
-   "publishedAt": "2026-12-16T21:25:22.73510485Z",
+   "publishedAt": "2026-12-16T21:25:22.735104Z",
    "class": "גמרא",
    "category": "סדר קודשים",
    "type": "",
@@ -16701,7 +16706,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-31T07:00:37Z",
+ "updatedAt": "2027-01-02T17:09:58Z",
  "ordering": {
   "authors": [
    "yakirButa",
